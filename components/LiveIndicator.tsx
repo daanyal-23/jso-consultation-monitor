@@ -31,9 +31,9 @@ export default function LiveIndicator({ status, toneScore, professionalismScore,
       {/* Header */}
       <div className="flex items-center gap-3 mb-5">
         <div className="relative w-4 h-4 flex-shrink-0">
-          {status !== 'idle' && (
+          {status && (
             <div className={`indicator-pulse absolute inset-0 rounded-full`}
-              style={{ background: cfg.color, ...(status !== 'idle' ? {} : {}) }} />
+              style={{ background: cfg.color }} />
           )}
           <div className="absolute inset-0 rounded-full" style={{ background: cfg.color }} />
         </div>
