@@ -77,8 +77,8 @@ In production, the agent would process fully dynamic, real-time consultation str
 
 1) Clone the repository:
 ```bash
-git clone <your-repo-link>
-cd <repo-name>
+git clone https://github.com/daanyal-23/jso-consultation-monitor.git
+cd https://github.com/daanyal-23/jso-consultation-monitor.git
 ```
 2) Install dependencies:
 ```bash
@@ -135,6 +135,6 @@ This prototype directly implements the core idea of Agentic JSO:
 
 ## 📌 Author
 
-Syed Daanyal Pasha
-Candidate — Agentic AI Engineer Intern
+Syed Daanyal Pasha <br>
+Candidate — Agentic AI Engineer Intern <br>
 AariyaTech Corp Private Limited
